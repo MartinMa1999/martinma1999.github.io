@@ -125,7 +125,7 @@ const About = () => {
     sr.reveal(revealContainer.current, srConfig());
   }, []);
 
-  const skills = ['Python', 'Java', 'C/C++', 'SQL', 'PHP', 'RAG', 'Docker', 'React'];
+  const skills = ['Java', 'Python', 'C/C++', 'SQL', 'KDB', 'RAG', 'Docker', 'React'];
 
   return (
     <StyledAboutSection id="about" ref={revealContainer}>
@@ -142,11 +142,13 @@ const About = () => {
             </p>
 
             <p>
-              Jumping ahead to the present, I ventured into building my own{' '}
-              <a href="https://www.linkedin.com/company/applyai2023/">Gen AI startup</a>, and am now
-              working at a <a href="https:/www.christoffersonrobb.com/">high-growth hedge fund</a>.
-              I'm focused on creating a faster, more extensible, and user-friendly web experience
-              powered by AI agents while developing advanced tools for our internal users.
+              I currently work in systematic trading at{' '}
+              <a href="https://www.ml.com/about-merrill-lynch.html"> Bank of America</a>, developing
+              algos and low-latency algorithmic trading strategies. Previously, I worked at a{' '}
+              <a href="https://www.christoffersonrobb.com/">hedge fund</a>, focusing on model
+              development, system optimization, and AI-powered tools for internal users. I also
+              ventured into building my{' '}
+              <a href="https://www.linkedin.com/company/applyai2023/">Gen AI startup</a>.
             </p>
 
             <p>Here are a few technologies I’ve been working with recently:</p>

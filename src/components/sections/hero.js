@@ -65,9 +65,9 @@ const Hero = () => {
   const four = (
     <>
       <p>
-        I'm a quantitative software engineer specializing in building financial applications and AI
-        systems. I love leveraging technology to create innovative solutions in the finance world.
-        If you're interested in collaborating or learning more,{' '}
+        I'm a quantitative developer & researcher specializing in credit market and AI systems. I
+        love leveraging technology to create innovative solutions in the finance world. If you're
+        interested in collaborating or learning more,{' '}
         <a href="#email-link">feel free to reach out!</a>
       </p>
     </>
